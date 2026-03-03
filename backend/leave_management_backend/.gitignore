@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Django
+*.sqlite3
+*.log
+local_settings.py
+media/
+staticfiles/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# mypy
+.mypy_cache/
+
+# Coverage
+.coverage
+htmlcov/
